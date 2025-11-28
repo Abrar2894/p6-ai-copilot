@@ -1,0 +1,28 @@
+PROJECT SPECIFICATION DOCUMENT
+
+Project: Office Building Construction
+Location: Downtown Business District
+
+MAIN ACTIVITIES:
+1. Site Preparation - Duration: 15 days - Resources: Excavation Team
+2. Foundation Work - Duration: 20 days - Resources: Concrete Crew  
+3. Structural Steel - Duration: 30 days - Resources: Steel Workers
+4. Electrical Installation - Duration: 25 days - Resources: Electricians
+5. Plumbing Work - Duration: 18 days - Resources: Plumbers
+6. Interior Finishing - Duration: 35 days - Resources: Finishing Crew
+
+MILESTONES:
+- Project Start: ASAP
+- Foundation Complete: Critical Milestone
+- Building Enclosed: Key Deliverable
+- Project Completion: Final Handover
+
+RESOURCE REQUIREMENTS:
+- Project Manager: 1
+- Construction Workers: 15
+- Equipment Operators: 3
+- Safety Officers: 2
+
+BUDGET ESTIMATE:
+Total Project Cost: $2,500,000
+Contingency: 10%

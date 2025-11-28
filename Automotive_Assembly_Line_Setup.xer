@@ -1,0 +1,32 @@
+%ERMHDR	15.2	15.2	1	0
+%ERMHDR	15.2	15.2	1	0
+%T	PROJECT
+%F	proj_id	proj_short_name	proj_name	plan_start_date	plan_end_date
+%R	1	Automotive Assembly 	Automotive Assembly Line Setup	2025-11-28	2026-08-19
+%T	PROJCAL
+%F	clndr_id	clndr_name	base_clndr_id	default_flag	proj_id
+%R	1	Standard	1	Y	1
+%T	TASK
+%F	task_id	task_code	task_name	proj_id	wbs_id	total_float_hr_cnt	status_code	rsrc_id	target_drtn_hr_cnt	target_start_date	target_end_date	act_start_date	act_end_date
+%R	1	A001	Factory Layout Planning	1	1	0	TK_Active		160	2025-11-28	2025-12-18		
+%R	2	A002	Equipment Procurement	1	1	0	TK_Active		360	2025-12-16	2026-01-30		
+%R	3	A003	Assembly Line Installation	1	1	0	TK_Active		480	2026-01-28	2026-03-29		
+%R	4	A004	Robotics Integration	1	1	0	TK_Active		320	2026-03-27	2026-05-06		
+%R	5	A005	Conveyor System Setup	1	1	0	TK_Active		280	2026-05-04	2026-06-08		
+%R	6	A006	Quality Control Station Setup	1	1	0	TK_Active		200	2026-06-06	2026-07-01		
+%R	7	A007	Staff Training	1	1	0	TK_Active		240	2026-06-29	2026-07-29		
+%R	8	A008	Test Production Run	1	1	0	TK_Active		120	2026-07-27	2026-08-11		
+%R	9	A009	Full Production Launch	1	1	0	TK_Active		80	2026-08-09	2026-08-19		
+%T	TASKPRED
+%F	task_pred_id	pred_task_id	succ_task_id	proj_id	pred_type	lag_hr_cnt
+%R	1	1	2	1	PR_FS	0
+%R	2	2	3	1	PR_FS	0
+%R	3	3	4	1	PR_FS	0
+%R	4	4	5	1	PR_FS	0
+%R	5	5	6	1	PR_FS	0
+%R	6	6	7	1	PR_FS	0
+%R	7	7	8	1	PR_FS	0
+%R	8	8	9	1	PR_FS	0
+%T	RSRC
+%F	rsrc_id	rsrc_name	rsrc_type	proj_id
+%R	1	General Construction Crew	Labor	1

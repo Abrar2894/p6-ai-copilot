@@ -1,0 +1,42 @@
+CONSTRUCTION PROJECT SPECIFICATION
+
+PROJECT: Commercial Office Building
+LOCATION: Downtown Business District
+DURATION: 180 Days
+BUDGET: $2,500,000
+
+MAIN ACTIVITIES:
+1. Site Preparation and Clearing - Duration: 15 days
+2. Foundation Excavation - Duration: 10 days  
+3. Concrete Foundation - Duration: 20 days
+4. Structural Steel Erection - Duration: 30 days
+5. Electrical Rough-in - Duration: 25 days
+6. Plumbing Installation - Duration: 18 days
+7. HVAC System Installation - Duration: 22 days
+8. Interior Drywall - Duration: 28 days
+9. Flooring Installation - Duration: 15 days
+10. Painting and Finishing - Duration: 20 days
+
+RESOURCES REQUIRED:
+- Project Manager
+- Site Supervisor
+- Concrete Crew (5 workers)
+- Steel Erection Team (8 workers)
+- Electrical Team (6 workers)
+- Plumbing Team (4 workers)
+- HVAC Technicians (4 workers)
+- Finishing Crew (10 workers)
+
+MILESTONES:
+- Project Kickoff: Day 1
+- Foundation Complete: Day 45
+- Building Enclosed: Day 105
+- Interior Complete: Day 165
+- Project Handover: Day 180
+
+DEPENDENCIES:
+- Foundation Excavation must follow Site Preparation
+- Concrete Foundation must follow Foundation Excavation
+- Structural Steel must follow Concrete Foundation
+- All MEP (Electrical, Plumbing, HVAC) can start after Structural Steel
+- Interior work follows MEP completion

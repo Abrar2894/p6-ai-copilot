@@ -1,0 +1,26 @@
+CONSTRUCTION PROJECT: High-Rise Office Tower
+LOCATION: Downtown Business District
+DURATION: 720 days
+BUDGET: $50,000,000
+
+ACTIVITIES:
+1. Site Preparation and Demolition - Duration: 30 days
+2. Excavation and Shoring - Duration: 45 days  
+3. Foundation and Substructure - Duration: 60 days
+4. Structural Steel Erection - Duration: 120 days
+5. Concrete Floors and Walls - Duration: 90 days
+6. MEP Rough-in - Duration: 150 days
+7. Exterior Cladding - Duration: 90 days
+8. Interior Finishes - Duration: 120 days
+9. Testing and Commissioning - Duration: 30 days
+
+RESOURCES:
+- Project Manager
+- Site Superintendent  
+- Structural Engineers
+- MEP Engineers
+- Steel Erection Crew
+- Concrete Crew
+- Electrical Team
+- Plumbing Team
+- Finishing Crew

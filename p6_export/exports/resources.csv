@@ -1,0 +1,4 @@
+Resource ID,Resource Name,Type,Max Units,Cost/Unit
+ENG1,Project Engineer,Labour,2,100
+LAB1,Construction Labor,Labour,10,50
+EQP1,Basic Equipment,Equipment,5,200

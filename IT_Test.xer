@@ -1,0 +1,28 @@
+%ERMHDR	15.2	15.2	1	0
+%ERMHDR	15.2	15.2	1	0
+%T	PROJECT
+%F	proj_id	proj_short_name	proj_name	plan_start_date	plan_end_date
+%R	1	IT Test	IT Test	2025-11-28	2026-07-19
+%T	PROJCAL
+%F	clndr_id	clndr_name	base_clndr_id	default_flag	proj_id
+%R	1	Standard	1	Y	1
+%T	TASK
+%F	task_id	task_code	task_name	proj_id	wbs_id	total_float_hr_cnt	status_code	rsrc_id	target_drtn_hr_cnt	target_start_date	target_end_date	act_start_date	act_end_date
+%R	1	A001	Requirements Gathering and Analysis	1	1	0	TK_Active		160	2025-11-28	2025-12-18		
+%R	2	A002	System Design and Architecture	1	1	0	TK_Active		200	2025-12-16	2026-01-10		
+%R	3	A003	Frontend Development	1	1	0	TK_Active		360	2026-01-08	2026-02-22		
+%R	4	A004	Backend Development	1	1	0	TK_Active		400	2026-02-20	2026-04-11		
+%R	5	A005	Database Implementation	1	1	0	TK_Active		240	2026-04-09	2026-05-09		
+%R	6	A006	Integration and API Development	1	1	0	TK_Active		280	2026-05-07	2026-06-11		
+%R	7	A007	Testing and QA	1	1	0	TK_Active		320	2026-06-09	2026-07-19		
+%T	TASKPRED
+%F	task_pred_id	pred_task_id	succ_task_id	proj_id	pred_type	lag_hr_cnt
+%R	1	1	2	1	PR_FS	0
+%R	2	2	3	1	PR_FS	0
+%R	3	3	4	1	PR_FS	0
+%R	4	4	5	1	PR_FS	0
+%R	5	5	6	1	PR_FS	0
+%R	6	6	7	1	PR_FS	0
+%T	RSRC
+%F	rsrc_id	rsrc_name	rsrc_type	proj_id
+%R	1	General Construction Crew	Labor	1

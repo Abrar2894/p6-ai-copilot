@@ -1,0 +1,5 @@
+Predecessor,Successor,Type,Lag
+A100,A101,FS,0
+A101,A102,FS,0
+A102,A103,FS,0
+A103,A104,FS,0

@@ -1,0 +1,6 @@
+Activity ID,Activity Name,Original Duration,Early Start,Early Finish,WBS Code
+A100,Design Phase,20,0,0,1.0
+A101,Permit Approval,30,0,0,1.0
+A102,Site Preparation,25,0,0,2.0
+A103,Foundation,35,0,0,3.0
+A104,Structure,45,0,0,4.0

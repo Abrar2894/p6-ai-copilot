@@ -1,0 +1,15 @@
+{
+  "project_summary": {
+    "total_activities": 5,
+    "project_duration": 130,
+    "critical_path": [
+      "A100",
+      "A101",
+      "A102",
+      "A103",
+      "A104"
+    ],
+    "total_budget": 130000,
+    "export_time": "2025-11-28T06:25:44.012693"
+  }
+}

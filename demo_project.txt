@@ -1,0 +1,9 @@
+Project: Demo Office Building
+Tasks: 
+- Design Phase: 2 weeks
+- Foundation: 3 weeks  
+- Structure: 4 weeks
+- Finishing: 2 weeks
+
+Total Duration: 11 weeks
+Budget: 00,000

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project xmlns="http://xmlns.oracle.com/Primavera/P6/V19.12/API/BusinessObjects">
+  <ProjectHeader>
+    <Name>Auto-Generated Project</Name>
+    <PlannedStartDate>2024-01-01</PlannedStartDate>
+    <DataDate>2024-01-01</DataDate>
+  </ProjectHeader>
+  <Activities>
+    <Activity>
+      <Id>A100</Id>
+      <Name>Site Preparation</Name>
+      <OriginalDuration>15</OriginalDuration>
+      <PlannedStartDate>2024-01-01</PlannedStartDate>
+      <EarlyStart>0</EarlyStart>
+      <EarlyFinish>0</EarlyFinish>
+    </Activity>
+    <Activity>
+      <Id>A101</Id>
+      <Name>Foundation Work</Name>
+      <OriginalDuration>20</OriginalDuration>
+      <PlannedStartDate>2024-01-01</PlannedStartDate>
+      <EarlyStart>0</EarlyStart>
+      <EarlyFinish>0</EarlyFinish>
+    </Activity>
+    <Activity>
+      <Id>A102</Id>
+      <Name>Structural Steel</Name>
+      <OriginalDuration>30</OriginalDuration>
+      <PlannedStartDate>2024-01-01</PlannedStartDate>
+      <EarlyStart>0</EarlyStart>
+      <EarlyFinish>0</EarlyFinish>
+    </Activity>
+    <Activity>
+      <Id>A103</Id>
+      <Name>Electrical Installation</Name>
+      <OriginalDuration>25</OriginalDuration>
+      <PlannedStartDate>2024-01-01</PlannedStartDate>
+      <EarlyStart>0</EarlyStart>
+      <EarlyFinish>0</EarlyFinish>
+    </Activity>
+    <Activity>
+      <Id>A104</Id>
+      <Name>Finishing Work</Name>
+      <OriginalDuration>40</OriginalDuration>
+      <PlannedStartDate>2024-01-01</PlannedStartDate>
+      <EarlyStart>0</EarlyStart>
+      <EarlyFinish>0</EarlyFinish>
+    </Activity>
+  </Activities>
+</Project>
